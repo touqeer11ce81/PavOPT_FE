@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use PavOpt, please cite the paper below."
+title: "PavOpt: reliability-controlled, cost- and carbon-optimal flexible pavement design"
+authors:
+  - family-names: Rind
+    given-names: Touqeer Ali
+    affiliation: "Ghulam Ishaq Khan Institute of Engineering Sciences and Technology"
+  - family-names: Ahmed
+    given-names: Shiraz
+    affiliation: "Ghulam Ishaq Khan Institute of Engineering Sciences and Technology"
+  - family-names: Waqas
+    given-names: Hafiz Ahmed
+    affiliation: "Ghulam Ishaq Khan Institute of Engineering Sciences and Technology"
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/USERNAME/pavopt"
+preferred-citation:
+  type: article
+  title: "Reliability-controlled machine-learning surrogates for cost- and carbon-optimal flexible pavement design"
+  authors:
+    - family-names: Rind
+      given-names: Touqeer Ali
+    - family-names: Ahmed
+      given-names: Shiraz
+    - family-names: Waqas
+      given-names: Hafiz Ahmed
+  journal: "International Journal of Pavement Research and Technology"
+  year: 2026
+  notes: "Under review"
